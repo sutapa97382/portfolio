@@ -58,7 +58,7 @@ This repository contains the source code for **Sutapa Maity's Personal Developer
 ## 📂 Project Structure
 
 ```bash
-portfolio/
+developer-portfolio/
 ├── 📄 index.html              # Single page portfolio markup
 ├── ⚡ script.js               # Mobile navigation, scroll observer & sticky header logic
 ├── 📄 SutapaMaity_Resume.pdf  # Downloadable PDF Resume
@@ -82,12 +82,12 @@ portfolio/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/sutapa97382/portfolio.git
+   git clone https://github.com/sutapa97382/developer-portfolio.git
    ```
 
 2. **Navigate to the directory:**
    ```bash
-   cd portfolio
+   cd developer-portfolio
    ```
 
 3. **Run the project:**
